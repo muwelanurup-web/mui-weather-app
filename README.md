@@ -1,16 +1,130 @@
-# React + Vite
+# 🌦️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Weather Application built using **React.js** and **Material UI (MUI)**. The application provides real-time weather information through a clean, intuitive, and visually appealing user interface.
 
-Currently, two official plugins are available:
+## 📌 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project demonstrates the integration of React components with Material UI to create a responsive weather dashboard. Users can search for any city and instantly view its current weather conditions.
 
-## React Compiler
+The project emphasizes component-based architecture, reusable UI elements, and responsive design principles.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Search weather by city name
+- Display current temperature
+- Shows:
+  - Weather condition
+  - Feels like temperature
+  - Maximum temperature
+  - Minimum temperature
+  - Humidity
+- Dynamic weather images
+- Responsive Material UI Cards
+- Clean and modern user interface
+- Component-based React architecture
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Material UI (MUI)
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+- OpenWeatherMap API *(or the API you used)*
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── InfoBox.jsx
+│   ├── SearchBox.jsx
+│   ├── WeatherApp.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/your-username/weather-app.git
+```
+
+### Navigate to the project
+
+```bash
+cd weather-app
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of the application here.
+
+Example:
+
+```
+screenshots/
+    home.png
+```
+
+---
+
+## 📖 Learning Outcomes
+
+This project helped in understanding:
+
+- React Functional Components
+- Props and State Management
+- Component Reusability
+- Material UI Components
+- API Integration
+- Responsive UI Design
+- Conditional Rendering
+
+---
+
+## 🔮 Future Improvements
+
+- 5-Day Weather Forecast
+- Hourly Forecast
+- Location-based Weather
+- Dark/Light Theme
+- Weather Icons based on API
+- Recent Search History
+- Loading Animations
+- Error Handling for Invalid Cities
+
+---
+
+## 👨‍💻 Author
+
+**Anurup Muwel**
+
+Feel free to contribute, raise issues, or suggest improvements.
